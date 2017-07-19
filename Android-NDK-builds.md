@@ -17,7 +17,7 @@ Follow instructions at https://developer.android.com/ndk/guides/index.html to in
 
 ### Libffi
 While libffi is technically supported by AOSP it's not included in the NDK, and only the MIPS builds are officially supported.
-The overall build procedure below include instructions for building libffi. 
+The overall build procedure below includes instructions for building libffi. 
 
 ## Build
 
@@ -26,11 +26,12 @@ and two hogl unit-tests that can run on target.
 This procedure should work on any Linux plaform supported by Android SDK.
 
     $ cd my-hogl-build
+    
     $ export NDK_MODULE_PATH=/full/path/to/my-hogl-build 
     $ git clone https://github.com/maxk-org/libffi
     $ cd libffi
     $ ndk-build NDK_PROJECT_PATH=$(pwd) APP_BUILD_SCRIPT=$(pwd)/Android.mk APP_PLATFORM=android-24  APP_ABI=armeabi-v7a,arm64-v8a,x86,x86_64 APP_STL=c++_shared
-
+    
     $ cd my-hogl-build
     $ git clone https://github.com/maxk-org/hogl
     $ cd hogl
