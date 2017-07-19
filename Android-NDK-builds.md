@@ -12,7 +12,7 @@ Minimum supported platform (aka API level) is _android-24_
 ## Dependencies
 
 ### Android Studio
-HOGL builds require Android Studio 2.2 or newer with latest supported Android NDK.
+HOGL builds require Android Studio 2.2 or newer with the latest supported Android NDK.
 Follow instructions at https://developer.android.com/ndk/guides/index.html to install and setup Android NDK.
 
 ### Libffi
